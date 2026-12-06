@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Two panels side by side: an identity form and a memory list">
+  <rect width="640" height="300" fill="#EDF0F7"/>
+  <rect x="0" y="0" width="640" height="300" fill="none"/>
+
+  <!-- left card: identity -->
+  <g>
+    <rect x="36" y="34" width="272" height="232" rx="18" fill="#FFFFFF" stroke="#D3D9E8"/>
+    <circle cx="68" cy="70" r="16" fill="#EEF1FE" stroke="#C9D0F0"/>
+    <circle cx="68" cy="65" r="6" fill="#6E7BF2"/>
+    <path d="M56 82c2-7 6-10 12-10s10 3 12 10" fill="#6E7BF2" opacity="0.55"/>
+    <rect x="94" y="60" width="96" height="9" rx="4.5" fill="#8C93B4"/>
+    <rect x="94" y="76" width="60" height="7" rx="3.5" fill="#C9D0E8"/>
+    <rect x="58" y="106" width="228" height="1" fill="#E6EAF4"/>
+
+    <rect x="58" y="122" width="54" height="8" rx="4" fill="#C3C9DE"/>
+    <rect x="58" y="138" width="228" height="26" rx="8" fill="#F6F8FD" stroke="#DFE4F1"/>
+    <rect x="68" y="147" width="88" height="8" rx="4" fill="#A9B1CC"/>
+
+    <rect x="58" y="178" width="66" height="8" rx="4" fill="#C3C9DE"/>
+    <rect x="58" y="194" width="228" height="26" rx="8" fill="#F6F8FD" stroke="#DFE4F1"/>
+    <rect x="68" y="203" width="132" height="8" rx="4" fill="#B7BED8"/>
+
+    <rect x="58" y="234" width="70" height="14" rx="7" fill="#EEF1FE" stroke="#C9D0F0"/>
+    <rect x="136" y="234" width="54" height="14" rx="7" fill="#F3F4F9" stroke="#E1E5F0"/>
+  </g>
+
+  <!-- right card: memory -->
+  <g>
+    <rect x="332" y="34" width="272" height="232" rx="18" fill="#FFFFFF" stroke="#D3D9E8"/>
+    <rect x="352" y="56" width="86" height="9" rx="4.5" fill="#8C93B4"/>
+    <rect x="500" y="54" width="84" height="15" rx="7.5" fill="#EEF1FE" stroke="#C9D0F0"/>
+
+    <g>
+      <circle cx="360" cy="102" r="5" fill="#6E7BF2"/>
+      <rect x="376" y="94" width="150" height="8" rx="4" fill="#AEB6D2"/>
+      <rect x="376" y="108" width="96" height="7" rx="3.5" fill="#D8DDEC"/>
+
+      <circle cx="360" cy="140" r="5" fill="#F0B968"/>
+      <rect x="376" y="132" width="176" height="8" rx="4" fill="#AEB6D2"/>
+      <rect x="376" y="146" width="72" height="7" rx="3.5" fill="#D8DDEC"/>
+
+      <circle cx="360" cy="178" r="5" fill="#7FCFB0"/>
+      <rect x="376" y="170" width="132" height="8" rx="4" fill="#AEB6D2"/>
+      <rect x="376" y="184" width="108" height="7" rx="3.5" fill="#D8DDEC"/>
+    </g>
+
+    <rect x="352" y="216" width="226" height="30" rx="9" fill="#F6F8FD" stroke="#DFE4F1"/>
+    <rect x="362" y="226" width="118" height="8" rx="4" fill="#C0C6DB"/>
+    <circle cx="562" cy="231" r="9" fill="#6E7BF2"/>
+    <path d="M558 231h8M562 227v8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- connector -->
+  <path d="M310 150h14" stroke="#B9C1DA" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+assets/design/
+assets/candidates/
+assets/agnes-image-*.png
+.DS_Store

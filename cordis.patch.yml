@@ -1,0 +1,5 @@
+- insert:
+    - id: banling
+      name: 'dsh-banling'
+      config:
+        dataDir: ''

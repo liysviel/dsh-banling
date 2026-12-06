@@ -1,0 +1,62 @@
+{
+  "name": "dsh-banling",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "伴灵：可定制 AI 伴侣。塑造性格/世界观/说话方式，从零开始成长，跨会话记住主人的事与口头禅，常驻注入上下文，能当第二大脑。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "companion",
+    "persona",
+    "memory",
+    "second-brain",
+    "伴灵",
+    "AI 伴侣",
+    "记忆"
+  ],
+  "license": "MIT",
+  "author": "banling",
+  "homepage": "https://github.com/liysviel/dsh-banling#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liysviel/dsh-banling.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liysviel/dsh-banling/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-256.png",
+    "docs",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    },
+    "manifestVersion": 1
+  },
+  "icon": "./icon.svg"
+}
