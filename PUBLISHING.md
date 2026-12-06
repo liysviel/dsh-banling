@@ -1,5 +1,7 @@
 # 发布到插件市场（dshmarket / Discover）
 
+> 当前状态：仓库 <https://github.com/liysviel/dsh-banling> 已推送；目录 PR [#21440](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21440) 已提交、等合并；npm 版本未发（本机无 npm 登录）。
+
 「dshmarket」有两个入口，背后是同一份社区目录：
 
 | 入口 | 读的是什么 |
